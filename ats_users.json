@@ -1,0 +1,6 @@
+{
+    "test@test.com": {
+        "pwd": "1234",
+        "credits": 20,
+        "plan": "Pro"
+    }}
