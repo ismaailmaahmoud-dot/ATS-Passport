@@ -1,0 +1,61 @@
+.homePage {
+  --home-bg: #f8fafc;
+  --home-section-bg: #f8fafc;
+  --home-card: #ffffff;
+  --home-card-soft: #fbfdff;
+  --home-text: #121827;
+  --home-muted: #526078;
+  --home-soft-muted: #66758b;
+  --home-border: #dde5ee;
+  --home-border-strong: #d8e0ea;
+  --home-accent: #ff5f72;
+  --home-accent-strong: #d94b5f;
+  --home-accent-soft: #fff0f2;
+  --home-accent-card: #fff7f8;
+  --home-shadow: 0 16px 50px rgba(18, 24, 39, 0.045);
+  --home-shadow-strong: 0 22px 70px rgba(18, 24, 39, 0.08);
+
+  background: var(--home-bg);
+  color: var(--home-text);
+}
+
+:global(html.dark) .homePage,
+:global(body.dark) .homePage,
+:global(.dark) .homePage,
+:global([data-theme="dark"]) .homePage {
+  --home-bg: #070b16;
+  --home-section-bg: #070b16;
+  --home-card: rgba(255, 255, 255, 0.035);
+  --home-card-soft: rgba(255, 255, 255, 0.025);
+  --home-text: #ffffff;
+  --home-muted: rgba(255, 255, 255, 0.62);
+  --home-soft-muted: rgba(255, 255, 255, 0.5);
+  --home-border: rgba(255, 255, 255, 0.1);
+  --home-border-strong: rgba(255, 255, 255, 0.14);
+  --home-accent: #ff5f72;
+  --home-accent-strong: #ff7b86;
+  --home-accent-soft: rgba(255, 95, 114, 0.12);
+  --home-accent-card: rgba(255, 95, 114, 0.08);
+  --home-shadow: none;
+  --home-shadow-strong: none;
+}
+
+.section {
+  background: var(--home-section-bg);
+}
+
+.card {
+  border: 1px solid var(--home-border);
+  background: var(--home-card);
+  box-shadow: var(--home-shadow);
+}
+
+.softCard {
+  border: 1px solid var(--home-border);
+  background: var(--home-card-soft);
+}
+
+.accentCard {
+  border: 1px solid rgba(255, 95, 114, 0.24);
+  background: var(--home-accent-card);
+}

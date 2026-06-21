@@ -1,0 +1,130 @@
+.analyzePage {
+  --analyze-bg: #f8fafc;
+  --analyze-bg-soft: #f7f9fc;
+
+  --analyze-text: #121827;
+  --analyze-muted: #526078;
+  --analyze-soft-muted: #66758b;
+
+  --analyze-card: #ffffff;
+  --analyze-card-soft: #fbfdff;
+  --analyze-card-strong: #ffffff;
+
+  --analyze-border: #dde5ee;
+  --analyze-border-strong: #d8e0ea;
+
+  --analyze-input: #ffffff;
+  --analyze-input-focus: #ffffff;
+
+  --analyze-accent: #ff5f72;
+  --analyze-accent-strong: #d94b5f;
+  --analyze-accent-soft: rgba(255, 123, 134, 0.095);
+
+  --analyze-success-soft: rgba(16, 185, 129, 0.1);
+  --analyze-warning-soft: rgba(245, 158, 11, 0.12);
+  --analyze-info-soft: rgba(14, 165, 233, 0.11);
+  --analyze-violet-soft: rgba(139, 92, 246, 0.11);
+
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.065),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #ffffff 0%, var(--analyze-bg) 42%, #ffffff 100%);
+  color: var(--analyze-text);
+}
+
+:global(html[data-theme="dark"]) .analyzePage {
+  --analyze-bg: #070b16;
+  --analyze-bg-soft: #0a1020;
+
+  --analyze-text: #f8fafc;
+  --analyze-muted: #a7b0c0;
+  --analyze-soft-muted: #7d889c;
+
+  --analyze-card: rgba(255, 255, 255, 0.045);
+  --analyze-card-soft: rgba(255, 255, 255, 0.035);
+  --analyze-card-strong: rgba(255, 255, 255, 0.06);
+
+  --analyze-border: rgba(255, 255, 255, 0.12);
+  --analyze-border-strong: rgba(255, 255, 255, 0.17);
+
+  --analyze-input: rgba(255, 255, 255, 0.045);
+  --analyze-input-focus: rgba(255, 255, 255, 0.06);
+
+  --analyze-accent: #ff7b86;
+  --analyze-accent-strong: #ff5f72;
+  --analyze-accent-soft: rgba(255, 123, 134, 0.12);
+
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.11),
+      transparent 30%
+    ),
+    linear-gradient(180deg, #070b16 0%, #091020 52%, #070b16 100%);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Keep forms readable inside analyze page */
+.analyzePage :global(input),
+.analyzePage :global(textarea),
+.analyzePage :global(select) {
+  background-color: var(--analyze-input) !important;
+  color: var(--analyze-text) !important;
+  border-color: var(--analyze-border) !important;
+}
+
+.analyzePage :global(input:focus),
+.analyzePage :global(textarea:focus),
+.analyzePage :global(select:focus) {
+  background-color: var(--analyze-input-focus) !important;
+  border-color: var(--analyze-accent) !important;
+}
+
+.analyzePage :global(input::placeholder),
+.analyzePage :global(textarea::placeholder) {
+  color: var(--analyze-soft-muted) !important;
+}
+
+.analyzePage :global(option) {
+  background-color: var(--analyze-card-strong);
+  color: var(--analyze-text);
+}
+
+/* Light status cards should not stay white in dark mode */
+.analyzePage :global(.bg-emerald-50) {
+  background-color: var(--analyze-success-soft) !important;
+}
+
+.analyzePage :global(.bg-violet-50) {
+  background-color: var(--analyze-violet-soft) !important;
+}
+
+.analyzePage :global(.bg-sky-50) {
+  background-color: var(--analyze-info-soft) !important;
+}
+
+.analyzePage :global(.bg-slate-100) {
+  background-color: rgba(148, 163, 184, 0.14) !important;
+}
+
+/* Make white buttons/cards readable in dark when old classes still exist */
+:global(html[data-theme="dark"]) .analyzePage :global(button.bg-white),
+:global(html[data-theme="dark"]) .analyzePage :global(a.bg-white) {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  color: var(--analyze-text) !important;
+}
+
+/* Shadows become calmer in dark */
+:global(html[data-theme="dark"]) .analyzePage :global([class*="shadow-"]) {
+  box-shadow: 0 14px 42px rgba(0, 0, 0, 0.18) !important;
+}

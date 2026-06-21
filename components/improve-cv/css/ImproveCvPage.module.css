@@ -1,0 +1,100 @@
+.improvePage {
+  min-height: 100svh;
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.065),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 42%, #ffffff 100%);
+  color: #121827;
+}
+
+:global(html[data-theme="dark"]) .improvePage {
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.11),
+      transparent 30%
+    ),
+    linear-gradient(180deg, #070b16 0%, #091020 52%, #070b16 100%);
+  color: #ffffff;
+}
+
+.softCard {
+  border: 1px solid #dde5ee;
+  background: #fbfdff;
+}
+
+:global(html[data-theme="dark"]) .softCard {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.highlight {
+  color: #16a36a;
+  font-weight: 800;
+}
+
+:global(html[data-theme="dark"]) .highlight {
+  color: #34d399;
+}
+
+.scrollArea {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.38) transparent;
+}
+
+.scrollArea::-webkit-scrollbar {
+  width: 7px;
+}
+
+.scrollArea::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.38);
+}
+
+.suggestionCard {
+  border: 1px solid #dde5ee;
+  background: #fbfdff;
+}
+
+:global(html[data-theme="dark"]) .suggestionCard {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.suggestionActions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.truthButton {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+  border-radius: 10px;
+  padding-inline: 10px;
+  font-size: 11.5px;
+  font-weight: 800;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease,
+    background 160ms ease;
+}
+
+@media (max-width: 640px) {
+  .suggestionActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .truthButton {
+    width: 100%;
+    white-space: normal;
+  }
+}

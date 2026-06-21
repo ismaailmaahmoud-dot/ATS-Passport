@@ -1,0 +1,146 @@
+.buildPage {
+  min-height: 100svh;
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.065),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 42%, #ffffff 100%);
+  color: #121827;
+}
+
+:global(html[data-theme="dark"]) .buildPage {
+  background:
+    radial-gradient(
+      circle at 12% 0%,
+      rgba(255, 123, 134, 0.11),
+      transparent 30%
+    ),
+    linear-gradient(180deg, #070b16 0%, #091020 52%, #070b16 100%);
+  color: #f8fafc;
+}
+
+.input {
+  height: 39px;
+  width: 100%;
+  border-radius: 9px;
+  border: 1px solid #d8e0ea;
+  background: #ffffff;
+  padding-inline: 12px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: #121827;
+  outline: none;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease;
+}
+
+.input:focus {
+  border-color: rgba(255, 95, 114, 0.52);
+  box-shadow: 0 0 0 3px rgba(255, 95, 114, 0.08);
+}
+
+:global(html[data-theme="dark"]) .input {
+  border-color: rgba(255, 255, 255, 0.17);
+  background: rgba(255, 255, 255, 0.045);
+  color: #f8fafc;
+}
+
+.textarea {
+  min-height: 118px;
+  width: 100%;
+  resize: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 12.8px;
+  font-weight: 650;
+  line-height: 1.65;
+  color: #121827;
+  outline: none;
+}
+
+.textarea::placeholder {
+  color: #66758b;
+}
+
+:global(html[data-theme="dark"]) .textarea {
+  color: #f8fafc;
+}
+
+:global(html[data-theme="dark"]) .textarea::placeholder {
+  color: #7d889c;
+}
+
+.stepLine {
+  position: absolute;
+  inset-inline: 44px;
+  top: 14px;
+  height: 1px;
+  background: #d8e0ea;
+}
+
+:global(html[data-theme="dark"]) .stepLine {
+  background: rgba(255, 255, 255, 0.17);
+}
+
+.cvPaper {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.045);
+}
+
+.scoreRing {
+  --score: 85%;
+  position: relative;
+  display: grid;
+  width: 70px;
+  height: 70px;
+  place-items: center;
+  border-radius: 999px;
+  background: conic-gradient(#ff5f72 var(--score), rgba(148, 163, 184, 0.2) 0);
+}
+
+:global(html[data-theme="dark"]) .scoreRing {
+  background: conic-gradient(#ff7b86 var(--score), rgba(255, 255, 255, 0.12) 0);
+}
+
+.scoreRing::before {
+  position: absolute;
+  inset: 7px;
+  border-radius: inherit;
+  background: #ffffff;
+  content: "";
+}
+
+:global(html[data-theme="dark"]) .scoreRing::before {
+  background: #091020;
+}
+
+.scoreRingValue {
+  position: relative;
+  z-index: 1;
+}
+
+.spinner {
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 95, 114, 0.2);
+  border-top-color: #ff5f72;
+  animation: buildSpin 850ms linear infinite;
+}
+
+:global(html[data-theme="dark"]) .spinner {
+  border-color: rgba(255, 123, 134, 0.2);
+  border-top-color: #ff7b86;
+}
+
+@keyframes buildSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}

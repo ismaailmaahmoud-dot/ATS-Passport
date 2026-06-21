@@ -1,0 +1,359 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --background: #090b10;
+  --foreground: #ffffff;
+
+  --auth-bg: #070b16;
+  --auth-text: #ffffff;
+  --auth-muted: rgba(255, 255, 255, 0.55);
+  --auth-soft-muted: rgba(255, 255, 255, 0.45);
+
+  --auth-card: rgba(255, 255, 255, 0.045);
+  --auth-card-strong: rgba(17, 24, 39, 0.72);
+  --auth-card-soft: rgba(16, 22, 36, 0.75);
+
+  --auth-border: rgba(255, 255, 255, 0.1);
+  --auth-border-strong: rgba(255, 255, 255, 0.12);
+
+  --auth-input: rgba(17, 24, 39, 0.55);
+  --auth-input-focus: rgba(17, 24, 39, 0.7);
+
+  --auth-divider: rgba(255, 255, 255, 0.1);
+  --auth-shadow: rgba(0, 0, 0, 0.45);
+
+  --auth-accent: #ff7b86;
+  --auth-accent-strong: #d94b5f;
+  --auth-accent-soft: rgba(255, 123, 134, 0.1);
+
+  --auth-background-image: url("/images/ats-auth-background.svg");
+  --auth-background-size: 100% auto;
+  --auth-background-opacity: 1;
+  --auth-background-filter: none;
+
+  --app-font-english: var(--font-geist-sans);
+  --app-font-arabic: var(--font-cairo);
+  --app-font-active: var(--font-geist-sans);
+
+  --ats-title: #ffffff;
+  --ats-title-soft: rgba(255, 255, 255, 0.88);
+  --ats-muted: rgba(255, 255, 255, 0.58);
+  --ats-soft-muted: rgba(255, 255, 255, 0.45);
+  --ats-border: rgba(255, 255, 255, 0.1);
+  --ats-accent: #ff7b86;
+  --ats-accent-strong: #d94b5f;
+  --ats-footer-title: rgba(255, 255, 255, 0.82);
+}
+
+[data-theme="light"] {
+  --background: #f6f8fb;
+  --foreground: #111827;
+
+  --auth-bg: #f6f8fb;
+  --auth-text: #111827;
+  --auth-muted: rgba(17, 24, 39, 0.62);
+  --auth-soft-muted: rgba(17, 24, 39, 0.45);
+
+  --auth-card: rgba(255, 255, 255, 0.78);
+  --auth-card-strong: rgba(255, 255, 255, 0.88);
+  --auth-card-soft: rgba(255, 255, 255, 0.74);
+
+  --auth-border: rgba(15, 23, 42, 0.1);
+  --auth-border-strong: rgba(15, 23, 42, 0.12);
+
+  --auth-input: rgba(255, 255, 255, 0.78);
+  --auth-input-focus: rgba(255, 255, 255, 0.94);
+
+  --auth-divider: rgba(15, 23, 42, 0.1);
+  --auth-shadow: rgba(15, 23, 42, 0.14);
+
+  --auth-accent: #ff6f86;
+  --auth-accent-strong: #d94b5f;
+  --auth-accent-soft: rgba(255, 111, 134, 0.11);
+
+  --auth-background-image: url("/images/ats-auth-background-light.svg");
+  --auth-background-size: 100% auto;
+  --auth-background-opacity: 1;
+  --auth-background-filter: saturate(0.98);
+
+  --ats-title: #121827;
+  --ats-title-soft: #172033;
+  --ats-muted: #526078;
+  --ats-soft-muted: #66758b;
+  --ats-border: #d8e0ea;
+  --ats-accent: #ff5f72;
+  --ats-accent-strong: #d94b5f;
+  --ats-footer-title: rgba(255, 255, 255, 0.82);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-arabic: var(--font-cairo);
+}
+
+/* Switch active app font when Arabic / RTL is enabled */
+html[lang="ar"],
+html[dir="rtl"] {
+  --app-font-active: var(--font-cairo);
+  --font-sans: var(--font-cairo);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background: var(--background);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  font-family:
+    var(--app-font-active), var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Force Cairo on Arabic pages, even if components use Tailwind font-sans */
+html[lang="ar"] body,
+html[dir="rtl"] body,
+html[lang="ar"] .font-sans,
+html[dir="rtl"] .font-sans,
+html[lang="ar"] button,
+html[dir="rtl"] button,
+html[lang="ar"] input,
+html[dir="rtl"] input,
+html[lang="ar"] textarea,
+html[dir="rtl"] textarea,
+html[lang="ar"] select,
+html[dir="rtl"] select {
+  font-family:
+    var(--font-cairo), var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Arabic text rendering */
+html[lang="ar"],
+html[dir="rtl"] {
+  text-rendering: geometricPrecision;
+}
+
+html[lang="ar"] body,
+html[dir="rtl"] body {
+  letter-spacing: 0;
+}
+
+/* Font helpers */
+.font-arabic {
+  font-family:
+    var(--font-cairo), var(--font-geist-sans), Arial, Helvetica, sans-serif !important;
+}
+
+.font-english {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif !important;
+}
+
+/* Make inputs inherit the selected font */
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  font-family: inherit;
+}
+
+/* Global ATS typography helpers */
+@layer components {
+  .ats-section-title {
+    color: var(--ats-title);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+
+  .ats-card-title {
+    color: var(--ats-title);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .ats-panel-title {
+    color: var(--ats-title);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.012em;
+  }
+
+  .ats-small-title {
+    color: var(--ats-title-soft);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .ats-card-description {
+    color: var(--ats-muted);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+  }
+
+  .ats-muted-text {
+    color: var(--ats-muted);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.65;
+  }
+
+  .ats-soft-muted-text {
+    color: var(--ats-soft-muted);
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .ats-soft-label {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .ats-footer-title {
+    color: var(--ats-footer-title);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .ats-footer-link {
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 180ms ease;
+  }
+
+  .ats-footer-link:hover {
+    color: #ff7b86;
+  }
+
+  .ats-divider-line {
+    height: 1px;
+    flex: 1;
+    background: var(--ats-border);
+  }
+
+  .ats-cv-section-label {
+    color: var(--ats-title);
+    font-size: 10.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .ats-accent-label {
+    color: var(--ats-accent);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Auth theme backgrounds */
+.auth-bg {
+  background:
+    radial-gradient(
+      circle at 13% 16%,
+      rgba(217, 75, 95, 0.16),
+      transparent 26%
+    ),
+    radial-gradient(
+      circle at 82% 20%,
+      rgba(74, 88, 255, 0.08),
+      transparent 30%
+    ),
+    var(--auth-bg);
+}
+
+[data-theme="light"] .auth-bg {
+  background:
+    radial-gradient(
+      circle at 16% 18%,
+      rgba(255, 111, 134, 0.14),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 80% 78%,
+      rgba(14, 165, 233, 0.1),
+      transparent 34%
+    ),
+    linear-gradient(135deg, #ffffff 0%, #f6f8fb 48%, #eef4fb 100%);
+}
+
+.auth-background-image {
+  background-image: var(--auth-background-image);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: var(--auth-background-opacity);
+  filter: var(--auth-background-filter);
+  will-change: transform;
+}
+
+/* Large desktop only */
+@media (min-width: 1440px) {
+  .auth-background-image {
+    background-size: var(--auth-background-size);
+  }
+}
+
+.auth-overlay {
+  background: radial-gradient(
+    circle at center,
+    transparent 0%,
+    rgba(7, 11, 22, 0.04) 45%,
+    rgba(7, 11, 22, 0.55) 100%
+  );
+}
+
+[data-theme="light"] .auth-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(246, 248, 251, 0.48)
+  );
+}
+
+/* Chrome autofill fix */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--auth-input) inset !important;
+  -webkit-text-fill-color: var(--auth-text) !important;
+  caret-color: var(--auth-text) !important;
+  border-color: var(--auth-border) !important;
+}

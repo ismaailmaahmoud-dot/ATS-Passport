@@ -1,0 +1,578 @@
+{
+  "auth": {
+    "productPreview": {
+      "cv": {
+        "title": "Uploaded CV",
+        "name": "Mohamed CV.pdf",
+        "meta": "2.4 MB",
+        "status": "Uploaded"
+      },
+      "job": {
+        "title": "Target Job",
+        "name": "Frontend Developer",
+        "meta": "Full-time",
+        "status": "On-site"
+      },
+      "score": {
+        "title": "Overall Match Score",
+        "status": "Good Match"
+      },
+      "matchBars": {
+        "skills": "Skills Match",
+        "experience": "Experience Match",
+        "keywords": "Keywords Match"
+      },
+      "missing": {
+        "title": "Missing Keywords"
+      },
+      "recommendation": {
+        "title": "AI Recommendation",
+        "desc": "Add the missing keywords in your CV and highlight more of your frontend projects."
+      }
+    },
+    "services": {
+      "analyze": {
+        "title": "Analyze CV",
+        "desc": "Get AI analysis and match score"
+      },
+      "improve": {
+        "title": "Improve CV",
+        "desc": "Get smart suggestions to improve your CV"
+      },
+      "build": {
+        "title": "Build CV",
+        "desc": "Create a professional CV from scratch"
+      }
+    },
+    "otpBrand": {
+      "badge": "Email verification",
+      "title": "Secure your ATS account.",
+      "highlight": "Start with verified access.",
+      "description": "Confirm your email before saving CV analysis results, missing keywords, and job-specific improvement plans.",
+      "preview": {
+        "title": "Verify email address",
+        "desc": "A one-time code protects your workspace and keeps your CV analysis private."
+      },
+      "steps": {
+        "account": {
+          "title": "Create your account",
+          "desc": "Submit your name, email, and password."
+        },
+        "inbox": {
+          "title": "Check your inbox",
+          "desc": "We send a 6-digit verification code to your email."
+        },
+        "activate": {
+          "title": "Activate workspace",
+          "desc": "Verify your account and start analyzing your CV."
+        }
+      },
+      "footer": {
+        "prefix": "Your account is",
+        "highlight": "protected before activation.",
+        "suffix": "We keep your CV data private."
+      }
+    },
+    "resetBrand": {
+      "badge": "Secure password reset",
+      "title": "Set a new password.",
+      "highlight": "Keep your CV data safe.",
+      "description": "Protect your saved CV analysis, match scores, missing keywords, and improvement recommendations with a strong password.",
+      "preview": {
+        "title": "Password protection",
+        "desc": "A strong password keeps your ATS workspace and CV insights private."
+      },
+      "steps": {
+        "link": {
+          "title": "Open reset link",
+          "desc": "Use the secure password reset link sent to your email."
+        },
+        "password": {
+          "title": "Create new password",
+          "desc": "Choose a stronger password for your ATS workspace."
+        },
+        "continue": {
+          "title": "Continue securely",
+          "desc": "Login again and continue improving your CV for jobs."
+        }
+      },
+      "footer": {
+        "prefix": "Your workspace stays",
+        "highlight": "protected and private.",
+        "suffix": "Only you can access your saved analysis."
+      }
+    },
+    "loginBrand": {
+      "badge": "AI-Powered CV Match",
+      "title": "Know your CV match.",
+      "highlight": "Get hired faster.",
+      "description": "Upload your CV and job description. Our AI analyzes the match, finds gaps, and shows you how to improve.",
+      "footer": {
+        "prefix": "Your data is",
+        "highlight": "secure and private.",
+        "suffix": "We never share your information."
+      }
+    },
+    "brand": {
+      "name": "ATS Platform",
+      "workspace": "CV matching workspace"
+    },
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Login to continue to your workspace",
+      "submit": "Login to ATS",
+      "createAccountText": "Don't have an account?",
+      "createAccount": "Create account"
+    },
+    "register": {
+      "title": "Create account",
+      "subtitle": "Start analyzing your CV and improve it for better job chances",
+      "submit": "Create ATS account",
+      "note": "Save your CV analysis, track missing keywords, and improve your CV for every job you apply to.",
+      "loginText": "Already have an account?",
+      "login": "Login"
+    },
+    "forgot": {
+      "title": "Reset password",
+      "subtitle": "Enter your email and we'll send you a secure link to recover your account.",
+      "submit": "Send reset link",
+      "note": "For your security, the reset link will expire after a short time.",
+      "backText": "Remember your password?",
+      "back": "Back to login"
+    },
+    "reset": {
+      "title": "Create new password",
+      "subtitle": "Choose a strong password to protect your ATS workspace and saved CV analysis.",
+      "submit": "Reset password",
+      "note": "Use at least 8 characters with letters, numbers, and one special symbol for better security.",
+      "backText": "Remember your password?",
+      "back": "Back to login"
+    },
+    "otp": {
+      "title": "Verify your email",
+      "subtitle": "Enter the 6-digit code we sent to your email to activate your ATS account.",
+      "label": "Verification code",
+      "submit": "Verify account",
+      "notice": "Didn't receive the code? Check your spam folder or request a new code.",
+      "expires": "Code expires in",
+      "resend": "Resend code",
+      "sending": "Sending...",
+      "changeEmail": "Change email"
+    },
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email address",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "newPassword": "New password",
+      "confirmNewPassword": "Confirm new password"
+    },
+    "placeholders": {
+      "fullName": "Mohamed Elgarhy",
+      "email": "you@example.com",
+      "password": "Enter your password",
+      "createPassword": "Create password",
+      "confirmPassword": "Confirm password",
+      "newPassword": "Enter new password",
+      "confirmNewPassword": "Confirm new password"
+    },
+    "links": {
+      "forgotPassword": "Forgot password?"
+    },
+    "validation": {
+      "required": "This field is required",
+      "email": "Enter a valid email address",
+      "nameMin": "Name must be at least 2 characters",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordMatch": "Passwords do not match",
+      "otpLength": "Enter the 6-digit verification code"
+    },
+    "forgotBrand": {
+      "badge": "Secure account recovery",
+      "title": "Forgot your password?",
+      "highlight": "Recover access safely.",
+      "description": "Get back to your CV analysis workspace with a secure reset flow. Your saved match scores, missing keywords, and improvements stay protected.",
+      "preview": {
+        "title": "Password Recovery",
+        "desc": "Reset your password and continue improving your CV for the right job."
+      },
+      "steps": {
+        "email": {
+          "title": "Enter your email",
+          "desc": "Use the email connected to your ATS workspace."
+        },
+        "link": {
+          "title": "Receive secure link",
+          "desc": "We send a protected reset link to your inbox."
+        },
+        "password": {
+          "title": "Create new password",
+          "desc": "Set a new password and continue your CV analysis."
+        }
+      },
+      "footer": {
+        "prefix": "Your account data is",
+        "highlight": "secure and private.",
+        "suffix": "We only use your email to send the reset link."
+      }
+    }
+  },
+  "home": {
+    "header": {
+      "brandName": "ATS Platform",
+      "nav": {
+        "home": "Home",
+        "features": "Features",
+        "howItWorks": "How It Works",
+        "analysis": "Analysis",
+        "improveCv": "Improve CV",
+        "buildCv": "Build CV",
+        "pricing": "Pricing"
+      },
+      "actions": {
+        "login": "Log in",
+        "getStarted": "Get Started"
+      }
+    },
+    "footer": {
+      "brandName": "ATS Platform",
+      "description": "AI-powered workspace to analyze, improve, and build ATS-friendly CVs so you can apply with more confidence.",
+      "product": {
+        "title": "Product",
+        "analyzeCv": "Analyze CV",
+        "improveCv": "Improve CV",
+        "buildCv": "Build CV",
+        "analysis": "Analysis",
+        "howItWorks": "How It Works"
+      },
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "blog": "Blog",
+        "careers": "Careers",
+        "contact": "Contact Us"
+      },
+      "resources": {
+        "title": "Resources",
+        "resumeTips": "Resume Tips",
+        "interviewTips": "Interview Tips",
+        "careerGuide": "Career Guide",
+        "helpCenter": "Help Center"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "cookies": "Cookie Policy"
+      },
+      "newsletter": {
+        "title": "Stay Updated",
+        "description": "Get practical CV, job matching, and career improvement tips.",
+        "placeholder": "Enter your email",
+        "button": "Subscribe"
+      },
+      "copyright": "© 2026 ATS Platform. All rights reserved.",
+      "bottomText": "CV + JD → AI Analysis → Better CV"
+    }
+  },
+  "analyze": {
+    "breadcrumb": "CV Analysis",
+    "title": "Analyze your CV",
+    "subtitle": "Upload your CV and paste the job description to get an AI-powered match score, missing skills, keyword gaps, and clear recommendations.",
+
+    "credits": {
+      "label": "Analyses left",
+      "meta": "of 3 this month",
+      "upgrade": "Upgrade"
+    },
+
+    "upload": {
+      "title": "Upload your CV",
+      "description": "We’ll parse your resume and extract key information.",
+      "dropTitle": "Drag & drop your CV here",
+      "or": "or",
+      "choose": "Choose file",
+      "meta": "PDF, DOCX, DOC • Max 10MB",
+      "filePlaceholder": "No CV uploaded yet",
+      "uploaded": "Uploaded",
+      "waiting": "Waiting for file",
+      "replace": "Replace file",
+      "steps": {
+        "parse": "Parsing document",
+        "extract": "Extracting sections",
+        "content": "Analyzing content",
+        "ready": "Ready for analysis"
+      }
+    },
+
+    "jd": {
+      "title": "Job description",
+      "description": "Paste the job description or add a job URL. The clearer the JD, the better the analysis.",
+      "pasteLabel": "Paste job description",
+      "placeholder": "Paste responsibilities, requirements, qualifications, and preferred skills here...",
+      "tip": "Tip: include responsibilities, requirements, and preferred skills.",
+      "urlLabel": "Or add job URL",
+      "fetch": "Fetch JD",
+      "autoExtract": "We’ll extract the job description automatically when backend is connected.",
+      "sampleTitle": "Sample JD loaded",
+      "sampleDescription": "Use a realistic sample to preview the page behavior.",
+      "useSample": "Use sample"
+    },
+
+    "role": {
+      "title": "Role details",
+      "optional": "optional but recommended",
+      "description": "These details help the AI tailor the analysis to your career level and target job.",
+      "targetRole": "Target role",
+      "seniority": "Seniority level",
+      "language": "Preferred language",
+      "mode": "Analysis mode"
+    },
+
+    "preview": {
+      "title": "What you’ll get",
+      "description": "Preview of your analysis report.",
+      "goodMatch": "Ready to analyze",
+      "notReady": "Complete the inputs",
+      "matchText": "You’ll see your match score and the exact areas to improve.",
+      "missingSkills": "Missing skills",
+      "missingSkillsText": "Discover important skills mentioned in the JD but missing from your CV.",
+      "keywordGaps": "Keyword gaps",
+      "keywordGapsText": "Find critical keywords and phrases to include naturally.",
+      "beforeAfter": "Before / After",
+      "beforeAfterText": "See how improvements can boost your match score.",
+      "aiRecommendations": "AI recommendations",
+      "aiRecommendationsText": "Get tailored suggestions to strengthen your CV instantly."
+    },
+
+    "privacy": {
+      "title": "100% secure & confidential",
+      "text": "Your files are private. Backend deletion rules will be added later.",
+      "inline": "Your data is private and secure. We never share your information with third parties.",
+      "learnMore": "Learn more about privacy"
+    },
+
+    "truth": {
+      "title": "Truth Guard coming next",
+      "text": "Before adding skills, we’ll ask if you actually used them in real work."
+    },
+
+    "steps": {
+      "title": "Simple 3-step process",
+      "subtitle": "Fast, clear, and user-focused.",
+      "upload": {
+        "title": "Upload CV",
+        "description": "Upload your resume in PDF or Word format."
+      },
+      "jd": {
+        "title": "Add Job Description",
+        "description": "Paste the JD or add a job URL."
+      },
+      "insights": {
+        "title": "Get AI Insights",
+        "description": "Receive match score and recommendations."
+      }
+    },
+
+    "actions": {
+      "start": "Start AI Analysis",
+      "loading": "Starting analysis...",
+      "requirements": "Upload a CV and add a job description to start."
+    },
+
+    "success": "Demo only: analysis started successfully. Backend connection comes later."
+  },
+
+  "results": {
+    "header": {
+      "eyebrow": "AI Match Report",
+      "title": "Your CV analysis is ready",
+      "subtitle": "We compared your CV with the {{role}} job description and found the strongest matches, main gaps, and next improvements."
+    },
+    "actions": {
+      "analyzeAnother": "Analyze another CV",
+      "improveCv": "Improve my CV",
+      "downloadReport": "Download report"
+    },
+    "score": {
+      "match": "Match",
+      "status": "Great match",
+      "description": "Your CV is well aligned with this role, but a few targeted improvements can make it stronger.",
+      "estimatedLift": "Can reach {{score}}% after fixing key gaps (+{{lift}}%)"
+    },
+    "status": {
+      "excellent": "Excellent",
+      "strong": "Strong",
+      "good": "Good",
+      "needsWork": "Needs work"
+    },
+    "sidebar": {
+      "report": "Report",
+      "sections": "Sections",
+      "analyzedAt": "Analyzed {{date}}"
+    },
+    "nav": {
+      "overview": "Overview",
+      "gaps": "Gaps",
+      "recommendations": "Recommendations",
+      "advanced": "Advanced analysis"
+    },
+    "hero": {
+      "pill": "Main result",
+      "title": "You are close to a strong application.",
+      "description": "Your CV already matches the core frontend stack. The biggest improvement opportunity is adding measurable achievements and a few missing keywords naturally.",
+      "targetRole": "Target role",
+      "targetCompany": "Target company",
+      "possibleLift": "Possible lift"
+    },
+    "breakdown": {
+      "skills": {
+        "title": "Skills Match",
+        "description": "Relevant hard skills found in your CV."
+      },
+      "experience": {
+        "title": "Experience Match",
+        "description": "How your experience aligns with the role."
+      },
+      "keywords": {
+        "title": "Keyword Match",
+        "description": "Important terms found or missing."
+      },
+      "ats": {
+        "title": "ATS Readability",
+        "description": "Structure, sections, and parsing quality."
+      }
+    },
+    "strengths": {
+      "title": "Top strengths",
+      "subtitle": "These points help your CV match the role.",
+      "items": {
+        "frontendStack": {
+          "title": "Strong frontend stack",
+          "description": "React, Next.js, TypeScript, and Tailwind CSS are clearly represented."
+        },
+        "jobTitle": {
+          "title": "Job title alignment",
+          "description": "Your profile title matches the target Frontend Developer role."
+        },
+        "atsReadable": {
+          "title": "ATS-readable structure",
+          "description": "Your CV has clear sections and a simple structure that ATS tools can parse."
+        }
+      }
+    },
+    "gaps": {
+      "title": "Main gaps",
+      "subtitle": "Fix these first to improve the score.",
+      "items": {
+        "measurableResults": {
+          "title": "Missing measurable impact",
+          "description": "Your experience needs more numbers, outcomes, and measurable achievements."
+        },
+        "keywordCoverage": {
+          "title": "Some keywords are missing",
+          "description": "A few important JD terms are not currently visible in your CV."
+        },
+        "summaryTargeting": {
+          "title": "Summary can be more targeted",
+          "description": "The summary should mention the target role and strongest relevant skills."
+        }
+      }
+    },
+    "missingSkills": {
+      "title": "Missing skills",
+      "subtitle": "Add these only if they reflect your real experience.",
+      "truthNote": "Truth Guard: do not add a skill unless you have actually used it or can honestly explain it."
+    },
+    "skillLevels": {
+      "critical": "Critical",
+      "recommended": "Recommended",
+      "optional": "Optional"
+    },
+    "skillTypes": {
+      "required": "Required skill",
+      "niceToHave": "Nice to have"
+    },
+    "keywords": {
+      "title": "Keyword signals",
+      "subtitle": "A quick view of important matched and missing terms."
+    },
+    "keywordStatus": {
+      "matched": "Matched",
+      "missing": "Missing"
+    },
+    "recommendations": {
+      "title": "Recommended improvements",
+      "subtitle": "Practical actions that can improve your CV before applying.",
+      "viewSuggestion": "View suggestion",
+      "items": {
+        "rewriteSummary": {
+          "title": "Rewrite the professional summary",
+          "description": "Make it more specific to the frontend role and include your strongest stack."
+        },
+        "addMetrics": {
+          "title": "Add measurable achievements",
+          "description": "Use numbers such as pages built, performance gains, or reusable components delivered."
+        },
+        "addKeywords": {
+          "title": "Add missing keywords naturally",
+          "description": "Add relevant keywords inside real experience bullets, not as random keyword stuffing."
+        }
+      }
+    },
+    "impact": {
+      "high": "High impact",
+      "medium": "Medium impact",
+      "low": "Low impact"
+    },
+    "cta": {
+      "pill": "Next step",
+      "title": "Turn this analysis into a better CV",
+      "description": "Apply safe rewrites, add missing keywords naturally, and preview your improved score before downloading.",
+      "button": "Improve my CV"
+    },
+    "advanced": {
+      "title": "Advanced analysis",
+      "subtitle": "Detailed checks for users who want to inspect keywords, ATS signals, and recruiter tips.",
+      "optional": "Optional",
+      "tabs": {
+        "keywords": "Keywords",
+        "ats": "ATS checks",
+        "comparison": "CV vs JD",
+        "recruiter": "Recruiter tips"
+      },
+      "keywordTable": {
+        "skill": "Skill",
+        "cv": "CV",
+        "jd": "JD",
+        "status": "Status"
+      },
+      "atsChecks": {
+        "contact": "Contact information found",
+        "headings": "Clear section headings",
+        "dates": "Dates are readable",
+        "format": "ATS-friendly format",
+        "length": "CV length is acceptable",
+        "links": "Professional links found"
+      },
+      "comparison": {
+        "cvTitle": "Your CV",
+        "jdTitle": "Job Description",
+        "cvTextStart": "Your CV highlights experience with",
+        "cvTextEnd": "and modern frontend development.",
+        "jdTextStart": "The job description focuses on",
+        "jdTextEnd": "plus performance, accessibility, and product collaboration."
+      },
+      "recruiter": {
+        "measurable": {
+          "title": "Add measurable results",
+          "description": "Recruiters respond better to achievements with numbers, scope, and outcomes."
+        },
+        "summary": {
+          "title": "Target the summary",
+          "description": "Use the summary to connect your experience directly to the target role."
+        }
+      }
+    }
+  }
+}
