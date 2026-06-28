@@ -12,7 +12,6 @@ yarn dev
 pnpm dev
 # or
 bun dev
-```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
@@ -75,3 +74,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - استخدم t("dot.key")
 - استخدم RTL logical utilities لما يلزم
 - ابعت الملف كامل بعد التعديل
+```
